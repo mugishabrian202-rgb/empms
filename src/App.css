@@ -1,0 +1,120 @@
+#root {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Simple header style */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  margin-bottom: 1.25rem;
+}
+.app-title {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+}
+.app-title h1 { margin: 0; font-size: 1.6rem; font-weight: 800; color: #f8fbff; }
+.app-sub { color: #9fb0c9; font-weight: 600; font-size: .95rem; }
+
+/* Layout tweaks */
+.grid-modern { display: grid; gap: 1.5rem; grid-template-columns: 1fr; }
+@media(min-width: 768px) { .grid-modern { grid-template-columns: 1fr 1fr; } }
+@media(min-width: 1100px) { .grid-modern { grid-template-columns: 420px 1fr; } }
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Keep small app specific overrides; primary theming lives in index.css */
+
+body.dark { background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%); }
+body.light { background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%); }
+
+/* keep spacing helpers */
+.form-row { margin-bottom: 0.25rem; }
+.label-text { display:block; margin-bottom: .25rem; color: var(--muted); font-weight:600; font-size:.9rem; }
+
+/* App layout */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  padding: 0;
+  margin: 0;
+}
+
+.dashboard-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive dashboard padding */
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 1rem;
+  }
+}
